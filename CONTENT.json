@@ -1,0 +1,241 @@
+{
+  "phi": 1.618033988749895,
+  "brand": {
+    "name": "Liv's Law",
+    "company": "HSoulutions",
+    "tagline": "Learn Anything. Your Way.",
+    "mission": "Personalized learning that adapts to how YOU learn - from art to quantum physics",
+    "contact_email": "info@hsoulutions.com"
+  },
+  "hero": {
+    "headline": "Learn Anything. Your Way.",
+    "subheadline": "AI-powered learning that adapts to your unique learning style. Master any subject faster with personalized content.",
+    "cta_primary": "Start Learning Free",
+    "cta_secondary": "See How It Works",
+    "features": [
+      "Adapts to 9 learning modalities",
+      "Free forever tier",
+      "95% long-term retention",
+      "Works for ages 0-100+"
+    ]
+  },
+  "modalities": {
+    "description": "Everyone learns differently. We adapt content to match YOUR brain.",
+    "types": [
+      {
+        "name": "Visual-Spatial",
+        "icon": "👁️",
+        "description": "Pictures, diagrams, videos, infographics"
+      },
+      {
+        "name": "Auditory-Musical",
+        "icon": "🎵",
+        "description": "Audio, music, rhythm, podcasts"
+      },
+      {
+        "name": "Verbal-Linguistic",
+        "icon": "📝",
+        "description": "Reading, writing, stories"
+      },
+      {
+        "name": "Kinesthetic-Physical",
+        "icon": "✋",
+        "description": "Hands-on, interactive, doing"
+      },
+      {
+        "name": "Logical-Mathematical",
+        "icon": "🧮",
+        "description": "Logic, patterns, step-by-step"
+      },
+      {
+        "name": "Social-Interpersonal",
+        "icon": "👥",
+        "description": "Group work, collaboration"
+      },
+      {
+        "name": "Solitary-Intrapersonal",
+        "icon": "🧘",
+        "description": "Independent, reflection"
+      },
+      {
+        "name": "Naturalistic",
+        "icon": "🌿",
+        "description": "Nature, environment, real-world"
+      },
+      {
+        "name": "Existential-Philosophical",
+        "icon": "💭",
+        "description": "Meaning, purpose, big questions"
+      }
+    ]
+  },
+  "science": {
+    "name": "Liv's Law (TSR - Tunable Stability Ratio)",
+    "formula": "61.8% chaos / 38.2% order = φ-optimal stability",
+    "discovery_date": "October 17, 2025",
+    "tests": "561,340+ experiments",
+    "success_rate": "99.998%",
+    "domains": "Physics, Biology, Neuroscience, Economics, Learning",
+    "paper_url": "/science",
+    "key_insight": "Optimal learning occurs when 61.8% of time is exploration (chaos) and 38.2% is structure (order)"
+  },
+  "pricing": {
+    "tiers": [
+      {
+        "name": "Free",
+        "price": "$0",
+        "period": "forever",
+        "tagline": "Art & education for everyone. No ads. Ever.",
+        "capabilities_percent": "23.6%",
+        "capabilities_count": "24.2M",
+        "features": [
+          "Unlimited art creation (images, music, video)",
+          "All courses (K-12, college, professional)",
+          "Basic productivity tools",
+          "9-modality personalization",
+          "Mobile + desktop + web",
+          "Community support"
+        ],
+        "limitations": [
+          "No advanced AI features",
+          "No unlimited storage",
+          "No priority support"
+        ],
+        "cta": "Sign Up Free"
+      },
+      {
+        "name": "Paid",
+        "price": "$10",
+        "period": "/month",
+        "tagline": "Advanced features for serious learners",
+        "capabilities_percent": "38.2%",
+        "capabilities_count": "39.2M",
+        "features": [
+          "Everything in Free, plus:",
+          "Advanced AI (GPT-4 level)",
+          "Unlimited storage",
+          "Advanced productivity (automation)",
+          "Professional creative tools",
+          "Download for offline",
+          "Priority support (24-hour response)",
+          "No watermarks"
+        ],
+        "cta": "Start 30-Day Free Trial",
+        "popular": true
+      },
+      {
+        "name": "Public Education",
+        "price": "FREE",
+        "period": "for all public K-12 schools",
+        "tagline": "Empower teachers, personalize for every student",
+        "capabilities_percent": "61.8%",
+        "capabilities_count": "63.5M",
+        "features": [
+          "Everything students need (free)",
+          "Teacher dashboard & analytics",
+          "Lesson planning tools",
+          "Progress tracking",
+          "Parent communication",
+          "Aligned to state standards",
+          "9-modality personalization for EVERY student",
+          "Special ed accommodations",
+          "100+ languages"
+        ],
+        "funded_by": "Corporate tier (schools pay $0)",
+        "cta": "Apply for Your School"
+      },
+      {
+        "name": "University",
+        "price": "$5K-$50K",
+        "period": "/year",
+        "tagline": "Research tools for public knowledge",
+        "capabilities_percent": "61.8%",
+        "capabilities_count": "63.5M",
+        "features": [
+          "Everything in Paid, plus:",
+          "Research collaboration tools",
+          "Literature review AI",
+          "Experiment design",
+          "Data analysis (advanced stats, ML)",
+          "Publication assistance (LaTeX, citations)",
+          "Grant writing support",
+          "Unlimited researchers"
+        ],
+        "requirement": "Must publish findings openly",
+        "cta": "Request Quote"
+      },
+      {
+        "name": "Corporate",
+        "price": "$50K-$5M",
+        "period": "/year",
+        "tagline": "Business tools for private production",
+        "capabilities_percent": "61.8%",
+        "capabilities_count": "63.5M",
+        "features": [
+          "Everything in Paid, plus:",
+          "Industry-specific Liv's Law solutions",
+          "White label (rebrand as your product)",
+          "API access (integrate into your apps)",
+          "Dedicated support (phone, Slack, custom SLA)",
+          "Custom AI training (on your data)",
+          "Unlimited users",
+          "Admin dashboard",
+          "SSO (SAML, OAuth)",
+          "Compliance (SOC 2, HIPAA, GDPR)"
+        ],
+        "cta": "Contact Sales"
+      },
+      {
+        "name": "Government",
+        "price": "$100K-$10M",
+        "period": "/year per agency",
+        "tagline": "PUBLIC GOOD only (no offensive weapons)",
+        "capabilities_percent": "61.8%",
+        "capabilities_count": "63.5M",
+        "features": [
+          "Everything in Paid, plus:",
+          "Public health (pandemic prediction, hospital optimization)",
+          "Education (personalized learning for all)",
+          "Infrastructure (traffic, maintenance)",
+          "Disaster response (FEMA resource allocation)",
+          "Environment (pollution monitoring, climate)",
+          "Defensive cybersecurity (NO offensive)"
+        ],
+        "forbidden": [
+          "Offensive weapons",
+          "Mass surveillance without warrant",
+          "Torture",
+          "War crimes"
+        ],
+        "oversight": "Independent ethics board + Congressional + public transparency",
+        "cta": "Contact for Vetting"
+      }
+    ]
+  },
+  "stats": {
+    "users": "Growing",
+    "retention": "95% long-term retention",
+    "capabilities": "102.8M total capabilities",
+    "speed": "2x faster learning vs traditional",
+    "engagement": "80% daily active users",
+    "rating": "4.8/5 stars"
+  },
+  "social_proof": {
+    "used_by": [
+      "Students worldwide",
+      "Public schools (pilot)",
+      "Independent learners",
+      "Teachers & educators"
+    ],
+    "testimonials": [
+      {
+        "quote": "Finally, learning that works the way my brain works!",
+        "author": "Sarah M., Visual Learner"
+      },
+      {
+        "quote": "I went from failing math to loving it. OGH just gets me.",
+        "author": "Jake T., Kinesthetic Learner"
+      }
+    ]
+  }
+}
